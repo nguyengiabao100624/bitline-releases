@@ -2,7 +2,7 @@
 
 **Kiểm chứng chất lượng âm thanh thật (Lossless / Hi-Res) & bật Bit-Perfect toàn máy cho Windows 10 / 11.**
 
-> **[Tải xuống BITLINE v6.8.3 cho Windows 64-bit (.exe — 48.4 MB)](https://github.com/nguyengiabao100624/bitline-releases/releases/latest/download/BITLINE-Setup-6.8.3.exe)**
+> **[Tải xuống BITLINE v6.9.0 cho Windows 64-bit (.exe — 48.5 MB)](https://github.com/nguyengiabao100624/bitline-releases/releases/latest/download/BITLINE-Setup-6.9.0.exe)**
 > Cài đặt 1 chạm · Không cần cài thêm .NET · Không đòi quyền Admin · Tự động cập nhật bản mới
 
 ---
@@ -37,7 +37,7 @@ Windows mặc định trộn lại toàn bộ âm thanh qua bộ xử lý hệ t
 
 ## Cài đặt & sử dụng nhanh
 
-1. Tải tệp **[BITLINE-Setup-6.8.3.exe](https://github.com/nguyengiabao100624/bitline-releases/releases/latest/download/BITLINE-Setup-6.8.3.exe)** tại mục **[Releases](https://github.com/nguyengiabao100624/bitline-releases/releases/latest)**.
+1. Tải tệp **[BITLINE-Setup-6.9.0.exe](https://github.com/nguyengiabao100624/bitline-releases/releases/latest/download/BITLINE-Setup-6.9.0.exe)** tại mục **[Releases](https://github.com/nguyengiabao100624/bitline-releases/releases/latest)**.
 2. Nhấp đúp để cài đặt (chỉ mất vài giây, không đòi quyền Administrator).
 3. Mở BITLINE: ứng dụng tự nhận thiết bị âm thanh & app đang phát.
    - *Mẹo:* Cài thêm **VB-Cable** (miễn phí) nếu muốn bật cầu nối gom âm thanh toàn bộ ứng dụng.
