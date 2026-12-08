@@ -2,7 +2,7 @@
 
 **Kiểm chứng chất lượng âm thanh thật (Lossless / Hi-Res) & bật Bit-Perfect toàn máy cho Windows 10 / 11.**
 
-> **[Tải xuống BITLINE v6.9.0 cho Windows 64-bit (.exe — 48.5 MB)](https://github.com/nguyengiabao100624/bitline-releases/releases/latest/download/BITLINE-Setup-6.9.0.exe)**
+> **[Tải xuống BITLINE v6.10.0 cho Windows 64-bit (.exe — 48.5 MB)](https://github.com/nguyengiabao100624/bitline-releases/releases/latest/download/BITLINE-Setup-6.10.0.exe)**
 > Cài đặt 1 chạm · Không cần cài thêm .NET · Không đòi quyền Admin · Tự động cập nhật bản mới
 
 ---
@@ -16,6 +16,9 @@ Windows mặc định trộn lại toàn bộ âm thanh qua bộ xử lý hệ t
 3. **Bật Bit-Perfect toàn máy bằng 1 nút bấm:** Gom âm thanh từ mọi trình duyệt, game và ứng dụng nghe nhạc truyền thẳng qua **WASAPI Exclusive** tới tai nghe dây / USB DAC — bỏ qua hoàn toàn hiệu ứng Windows mà vẫn chỉnh được âm lượng bằng thanh loa Windows bình thường.
 4. **An toàn cho Tai nghe Bluetooth & Loa Laptop:** Tự động dùng **Cầu nối sạch Bluetooth (Shared)** giúp giữ đúng tốc độ phát `1x / 2x / 3x` trên YouTube & mọi app (không bị kẹt xung nhịp chậm tiếng), đồng thời giữ nguyên bảo vệ loa SmartAmp OEM trên loa laptop.
 5. **Trình phát nhạc Lossless gọn đẹp, đa giao diện:** Quản lý danh sách phát (lưu lịch sử tự động, tìm kiếm không dấu, trộn bài, lặp 1 bài / cả danh sách, nghe song song cùng app khác), **6 bảng màu × 3 bố cục** (`Studio`, `Split 2 cột`, `Tối giản`), tùy chỉnh kích thước cửa sổ toàn màn hình và tự cập nhật bản mới ngay trong app.
+6. 
+6. **Thư viện nhạc đa nguồn & chỉnh sửa thông tin toàn diện:** Tự động đồng bộ các bài hát đã thêm vào Thư viện kèm thẻ thông tin và ảnh bìa nhúng; quét kho nhạc Google Drive / OneDrive / ổ mạng nhiều tầng không tải trước (0 byte); thêm, xóa và chỉnh sửa tên bài hát, nghệ sĩ, album, năm phát hành, thể loại cùng ảnh bìa bài hát/album/nghệ sĩ trực tiếp.
+
 
 ---
 
@@ -37,7 +40,7 @@ Windows mặc định trộn lại toàn bộ âm thanh qua bộ xử lý hệ t
 
 ## Cài đặt & sử dụng nhanh
 
-1. Tải tệp **[BITLINE-Setup-6.9.0.exe](https://github.com/nguyengiabao100624/bitline-releases/releases/latest/download/BITLINE-Setup-6.9.0.exe)** tại mục **[Releases](https://github.com/nguyengiabao100624/bitline-releases/releases/latest)**.
+1. Tải tệp **[BITLINE-Setup-6.10.0.exe](https://github.com/nguyengiabao100624/bitline-releases/releases/latest/download/BITLINE-Setup-6.10.0.exe)** tại mục **[Releases](https://github.com/nguyengiabao100624/bitline-releases/releases/latest)**.
 2. Nhấp đúp để cài đặt (chỉ mất vài giây, không đòi quyền Administrator).
 3. Mở BITLINE: ứng dụng tự nhận thiết bị âm thanh & app đang phát.
    - *Mẹo:* Cài thêm **VB-Cable** (miễn phí) nếu muốn bật cầu nối gom âm thanh toàn bộ ứng dụng.
