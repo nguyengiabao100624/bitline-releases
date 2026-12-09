@@ -2,7 +2,7 @@
 
 **Kiểm chứng chất lượng âm thanh thật (Lossless / Hi-Res) & bật Bit-Perfect toàn máy cho Windows 10 / 11.**
 
-> **[Tải xuống BITLINE v6.11.0 cho Windows 64-bit (.exe — 48.51 MB)](https://github.com/nguyengiabao100624/bitline-releases/releases/latest/download/BITLINE-Setup-6.11.0.exe)**
+> **[Tải xuống BITLINE v6.12.0 cho Windows 64-bit (.exe — 48.53 MB)](https://github.com/nguyengiabao100624/bitline-releases/releases/latest/download/BITLINE-Setup-6.12.0.exe)**
 > Cài đặt 1 chạm · Không cần cài thêm .NET · Không đòi quyền Admin · Tự động cập nhật bản mới
 
 ---
@@ -14,10 +14,10 @@ Windows mặc định trộn lại toàn bộ âm thanh qua bộ xử lý hệ t
 1. **Phát hiện nhạc Hi-Res / Lossless thật hay giả (upsample / nén lại):** Tự động phân tích trực tiếp tệp nhạc (`FLAC`, `WAV`, `AIFF`, `ALAC`, `MP3`, `AAC`) và đo phổ tần thời gian thực (FFT 30 Hz + mạch 24-bit hoạt động) để biết bản thu có thật sự giữ đủ dải tần & độ sâu bit hay chỉ là file nâng khống.
 2. **Đối chiếu 5 lớp: Nguồn gốc vs Thực tế tới tai nghe:** Tự nhận diện ứng dụng đang phát (YouTube/Chrome/Brave, Spotify, Tidal, foobar2000, game...) và báo rõ tiếng có đang bị Windows can thiệp, hạ tần số lấy mẫu, cắt xuống 16-bit hay bị nén Bluetooth A2DP hay không.
 3. **Bật Bit-Perfect toàn máy bằng 1 nút bấm:** Gom âm thanh từ mọi trình duyệt, game và ứng dụng nghe nhạc truyền thẳng qua **WASAPI Exclusive** tới tai nghe dây / USB DAC — bỏ qua hoàn toàn hiệu ứng Windows mà vẫn chỉnh được âm lượng bằng thanh loa Windows bình thường.
-4. **An toàn cho Tai nghe Bluetooth & Loa Laptop:** Tự động dùng **Cầu nối sạch Bluetooth (Shared)** giúp giữ đúng tốc độ phát `1x / 2x / 3x` trên YouTube & mọi app (không bị kẹt xung nhịp chậm tiếng), đồng thời giữ nguyên bảo vệ loa SmartAmp OEM trên loa laptop.
+4. **An toàn, mượt mà cho Tai nghe Bluetooth & Loa Laptop:** Tự động dùng **Cầu nối sạch Bluetooth (Shared)** với bộ đệm chống lách tách/giật tiếng khi xem YouTube & mở nhiều app (`60 ms` / `70–115 ms`), đo Loopback hậu APO trung thực, giữ đúng tốc độ phát `1x / 2x / 3x` và bảo vệ loa SmartAmp OEM trên loa laptop.
 5. **Trình phát nhạc Lossless gọn đẹp, đa giao diện:** Quản lý danh sách phát (lưu lịch sử tự động, tìm kiếm không dấu, trộn bài, lặp 1 bài / cả danh sách, nghe song song cùng app khác), **6 bảng màu × 3 bố cục** (`Studio`, `Split 2 cột`, `Tối giản`), tùy chỉnh kích thước cửa sổ toàn màn hình và tự cập nhật bản mới ngay trong app.
 6. **Thư viện nhạc đa nguồn & chỉnh sửa thông tin toàn diện:** Tự động đồng bộ các bài hát đã thêm vào Thư viện kèm thẻ thông tin và ảnh bìa nhúng; quét kho nhạc Google Drive / OneDrive / ổ mạng nhiều tầng không tải trước (0 byte); thêm, xóa và chỉnh sửa tên bài hát, nghệ sĩ, album, năm phát hành, thể loại cùng ảnh bìa bài hát/album/nghệ sĩ trực tiếp.
-7. **Đồng bộ Peace Equalizer / Equalizer APO 64-bit trực tiếp trong luồng WASAPI Exclusive:** Giữ nguyên thanh trượt và preset trên Peace Equalizer ngay cả khi bật **WASAPI Exclusive** (phát trực tiếp lẫn cầu nối toàn máy), tự động chống nhân đôi EQ khi chạy Shared và hiển thị biểu đồ đường cong đáp tuyến EQ thời gian thực.
+7. **Đồng bộ & phát hiện trung thực Peace Equalizer / Equalizer APO (64-bit):** Tự động quét Registry Windows APO, đọc trạng thái mở, nút nguồn, tắt tiếng và preset của Peace; giữ nguyên EQ trong **WASAPI Exclusive**, chống nhân đôi EQ trên cả Exclusive lẫn Bluetooth Shared, kèm nút tắt APO 1 chạm và biểu đồ đáp tuyến **10 Hz – 20 kHz (-30 đến +30 dB)**.
 
 ---
 
@@ -39,7 +39,7 @@ Windows mặc định trộn lại toàn bộ âm thanh qua bộ xử lý hệ t
 
 ## Cài đặt & sử dụng nhanh
 
-1. Tải tệp **[BITLINE-Setup-6.11.0.exe](https://github.com/nguyengiabao100624/bitline-releases/releases/latest/download/BITLINE-Setup-6.11.0.exe)** tại mục **[Releases](https://github.com/nguyengiabao100624/bitline-releases/releases/latest)**.
+1. Tải tệp **[BITLINE-Setup-6.12.0.exe](https://github.com/nguyengiabao100624/bitline-releases/releases/latest/download/BITLINE-Setup-6.12.0.exe)** tại mục **[Releases](https://github.com/nguyengiabao100624/bitline-releases/releases/latest)**.
 2. Nhấp đúp để cài đặt (chỉ mất vài giây, không đòi quyền Administrator).
 3. Mở BITLINE: ứng dụng tự nhận thiết bị âm thanh & app đang phát.
    - *Mẹo:* Cài thêm **VB-Cable** (miễn phí) nếu muốn bật cầu nối gom âm thanh toàn bộ ứng dụng.
